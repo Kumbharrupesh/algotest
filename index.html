@@ -26,7 +26,7 @@
 <meta property="og:image" content="https://nexztec.site/nexztech-logo.png">
 <meta name="twitter:image" content="https://nexztec.site/nexztech-logo.png">
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <script type="application/ld+json">
@@ -1291,6 +1291,44 @@
             transform: translateY(0);
         }
     </style>
+<style>
+:root{--ink:#090d22;--gold:#e8b55c;--primary:#5b52f0;--light:#f5f6fc;--gradient:linear-gradient(135deg,#7c6cff,#22c3ee)}
+body{font-family:'Manrope',sans-serif;line-height:1.65}
+h1,h2,h3,h4,.price,.stat-number,.logo{font-family:'Sora',sans-serif;letter-spacing:-.02em}
+nav .nav-links a{color:#e6e8ff}
+nav.scrolled{background:rgba(9,13,34,.88);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+nav .logo{background:none;-webkit-text-fill-color:#fff;font-size:1.5rem}
+.menu-toggle{color:#fff;position:relative;z-index:1002}
+.hero{background:radial-gradient(circle at 80% 30%,#2b2479 0,transparent 45%),radial-gradient(circle at 0 100%,#0b4a66 0,transparent 40%),var(--ink);color:#fff;gap:2rem}
+.hero::before,.hero::after{display:none}
+.hero h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.12}
+.hero h1 span{display:block;min-height:1.2em}
+.hero p{color:#b9bedf}
+.hero-badge{background:none;border:1px solid var(--gold);color:var(--gold)}
+.hero .btn-secondary{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.art{width:100%;max-width:460px;height:auto}
+.bob{animation:bob 6s ease-in-out infinite}.b2{animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.btn{border-radius:12px}
+.btn-primary{box-shadow:0 12px 30px rgba(91,82,240,.4)}
+.stats{background:var(--ink);border-top:1px solid rgba(232,181,92,.25)}
+.services-grid{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.service-card,.tech-item,.process-step{border:1px solid #e4e6f5}
+.service-card::before{background:linear-gradient(150deg,#1b1f55,var(--ink))}
+.pricing-grid{align-items:stretch}
+.pricing-card{border:1px solid #e4e6f5;border-radius:24px}
+.pricing-card.featured{background:linear-gradient(160deg,#1d2060,var(--ink));color:#fff;border:2px solid var(--gold)}
+.pricing-card.featured .price,.pricing-card.featured li,.pricing-card.featured span{color:#fff;-webkit-text-fill-color:#fff}
+.pricing-card.featured .pricing-badge{background:var(--gold);color:var(--ink);-webkit-text-fill-color:var(--ink)}
+.portfolio-item{border-radius:22px}
+.portfolio-bg{position:relative}
+.portfolio-bg::after{content:'';position:absolute;inset:0;background:repeating-radial-gradient(circle at 100% 0,transparent 0 28px,rgba(255,255,255,.14) 29px 30px)}
+footer{background:var(--ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(hover:none){.portfolio-overlay{opacity:1;transform:none;top:auto;height:auto;bottom:0;padding:1rem}}
+@media(max-width:768px){.nav-links{background:var(--ink)!important}.floating-cards{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1!important;transform:none!important}}
+</style>
 </head>
 <body>
     <!-- Loader -->
@@ -1343,22 +1381,20 @@
             </div>
         </div>
         <div class="hero-image">
-            <div class="floating-cards">
-                <div class="floating-card">
-                    <i class="fab fa-android"></i>
-                </div>
-                <div class="floating-card">
-                    <i class="fab fa-react"></i>
-                </div>
-                <div class="floating-card">
-                    <i class="fab fa-apple"></i>
-                </div>
-                <div class="floating-card">
-                    <i class="fas fa-globe"></i>
-                </div>
-            </div>
-        </div>
-    </header>
+<svg class="art" viewBox="0 0 460 500" role="img" aria-label="Mobile app and website design illustration">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7c6cff"/><stop offset="1" stop-color="#22c3ee"/></linearGradient></defs>
+<g fill="none" stroke="#e8b55c" stroke-opacity=".35"><ellipse cx="230" cy="250" rx="220" ry="92" transform="rotate(-24 230 250)"/><ellipse cx="230" cy="250" rx="220" ry="92" transform="rotate(34 230 250)"/></g>
+<rect x="125" y="30" width="210" height="430" rx="34" fill="#141a38" stroke="url(#g)" stroke-width="3"/>
+<rect x="195" y="44" width="70" height="9" rx="4" fill="#2a3260"/>
+<rect x="145" y="74" width="170" height="110" rx="18" fill="url(#g)"/>
+<path d="M160 160l30-28 28 14 34-42 45 18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<g fill="#222a55"><rect x="145" y="200" width="79" height="82" rx="14"/><rect x="236" y="200" width="79" height="82" rx="14"/><rect x="145" y="296" width="170" height="44" rx="12"/><rect x="145" y="350" width="170" height="44" rx="12"/></g>
+<g fill="url(#g)"><circle cx="170" cy="226" r="11"/><circle cx="261" cy="226" r="11"/><circle cx="167" cy="318" r="9"/><circle cx="167" cy="372" r="9"/><rect x="180" y="412" width="100" height="28" rx="14"/></g>
+<g class="bob"><rect x="14" y="130" width="140" height="78" rx="14" fill="#fff"/><path d="M58 154l-16 15 16 15M108 154l16 15-16 15M90 150l-13 38" fill="none" stroke="#4f46e5" stroke-width="5" stroke-linecap="round"/></g>
+<g class="bob b2"><rect x="300" y="300" width="146" height="86" rx="14" fill="#fff"/><path d="M318 364v-18M340 364v-30M362 364v-24M384 364v-44M406 364v-52" stroke="#e8b55c" stroke-width="12" stroke-linecap="round"/></g>
+</svg>
+</div>
+</header>
 
     <!-- Stats Section -->
     <section class="stats">
@@ -1376,7 +1412,7 @@
         </div>
         <div class="stat-item reveal">
             <div class="stat-number" data-target="100">0</div>
-            <div class="stat-label">Success Rate %</div>
+            <div class="stat-label">Success Rate</div>
         </div>
     </section>
 
@@ -1530,7 +1566,7 @@
         <div class="pricing-grid">
             <div class="pricing-card reveal">
                 <h3>Starter</h3>
-                <div class="price">&#8377 12,000<span>/project</span></div>
+                <div class="price">&#8377;8,400<span>/project</span></div>
                 <ul class="pricing-features">
                     <li><i class="fas fa-check"></i> Simple Mobile App</li>
                     <li><i class="fas fa-check"></i> Basic UI Design</li>
@@ -1544,7 +1580,7 @@
             <div class="pricing-card featured reveal">
                 <span class="pricing-badge">Most Popular</span>
                 <h3>Professional</h3>
-                <div class="price">&#8377 72,000<span>/project</span></div>
+                <div class="price">&#8377;50,400<span>/project</span></div>
                 <ul class="pricing-features">
                     <li><i class="fas fa-check"></i> Complex Mobile App</li>
                     <li><i class="fas fa-check"></i> Premium UI/UX</li>
@@ -1557,7 +1593,7 @@
             </div>
             <div class="pricing-card reveal">
                 <h3>Enterprise</h3>
-                <div class="price">&#8377 1,20,000<span>/project</span></div>
+                <div class="price">&#8377;84,000<span>/project</span></div>
                 <ul class="pricing-features">
                     <li><i class="fas fa-check"></i> Full-Scale Solution</li>
                     <li><i class="fas fa-check"></i> Custom Design</li>
@@ -1673,7 +1709,7 @@
                 </div>
                 <p class="testimonial-content">"Excellent work! Delivered our Android app on time and within budget. The quality exceeded our expectations. Highly recommended for startups looking for affordable solutions."</p>
                 <div class="testimonial-author">
-                    <div class="author-avatar">JD</div>
+                    <div class="author-avatar">HD</div>
                     <div class="author-info">
                         <h4>Harshita D.</h4>
                         <span>makeup artist</span>
@@ -1768,10 +1804,10 @@
                 <label>Budget Range</label>
                 <select name="budget" required>
                     <option value="">Select budget range</option>
-                    <option>₹8,000 - ₹15,000</option>
-                    <option>₹25,000 - ₹50,000</option>
-                    <option>₹55,000 - ₹90,000</option>
-                    <option>₹90,000+</option>
+                    <option>₹5,600 - ₹10,500</option>
+                    <option>₹17,500 - ₹35,000</option>
+                    <option>₹38,500 - ₹63,000</option>
+                    <option>₹63,000+</option>
                 </select>
             </div>
 
@@ -1838,7 +1874,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 NexzTech. All rights reserved. | Affordable IT Solutions Worldwide</p>
+            <p>&copy; 2026 NexzTech. All rights reserved. | Affordable IT Solutions Worldwide</p>
         </div>
     </footer>
 
@@ -1848,7 +1884,7 @@
     </a>
 
     <!-- WhatsApp Button -->
-    <a href="https://wa.me/8338061416" class="whatsapp-btn" target="_blank" aria-label="Contact on WhatsApp">
+    <a href="https://wa.me/918338061416" class="whatsapp-btn" target="_blank" aria-label="Contact on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 
@@ -1860,18 +1896,13 @@
         "name": "NexzTech",
         "description": "Professional IT services including Android, iOS, Web Development and SEO at affordable prices",
         "url": "https://nexztec.site",
-        "telephone": "+1-234-567-8900",
+        "telephone": "+91-8338061416",
         "address": {
             "@type": "PostalAddress",
             "addressCountry": "Worldwide"
         },
         "priceRange": "$",
         "openingHours": "Mo-Fr 09:00-18:00",
-        "sameAs": [
-            "https://facebook.com/techcraft",
-            "https://twitter.com/techcraft",
-            "https://linkedin.com/company/techcraft"
-        ],
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "IT Services",
@@ -1992,7 +2023,7 @@
                             counter.textContent = Math.ceil(current) + '+';
                             requestAnimationFrame(updateCounter);
                         } else {
-                            counter.textContent = target + '+';
+                            counter.textContent = target + (target === 100 ? '%' : '+');
                         }
                     };
 
@@ -2088,6 +2119,3 @@ form.addEventListener("submit", async function (e) {
     </script>
 </body>
 </html>
-
-
-
